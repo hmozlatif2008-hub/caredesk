@@ -2,11 +2,13 @@
 
 CareDesk is a Laravel API and React workspace for clinic operations: patient contact records, appointment scheduling, call history, agent configuration, message drafts, notifications, and subscription records. Message drafts are saved but not delivered. The receptionist simulator uses fixed preview replies; no AI model, speech service, SIP provider, real call capture, or payment processor is connected.
 
-## Stack
+## Languages and stack
 
-- React 18, Vite, React Router, Axios, React Hook Form, Recharts, Lucide, Tailwind CSS
-- Laravel 13 REST API, Sanctum cookie authentication, Eloquent, request validation
-- MySQL for the application database; PHPUnit uses an isolated in-memory SQLite database
+- **PHP** — Laravel 13 REST API, Sanctum cookie authentication, Eloquent, and request validation
+- **JavaScript (JSX)** — React 18 frontend, Vite, React Router, Axios, React Hook Form, Recharts, and Lucide
+- **CSS** — Tailwind CSS and custom interface styles
+- **HTML** — Vite application shell
+- **Database** — MySQL for the application; PHPUnit uses an isolated in-memory SQLite database
 
 ## Run locally
 
